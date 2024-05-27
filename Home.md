@@ -26,7 +26,7 @@
 - ${{\textsf{\color{#2FEEDC}sprite\}}}\$ ``sprSoul`` - Fake SOUL
 - ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}sprite\}}}\$ ${{\textsf{\color{gray}sprFg1\}}}$ - Fake FIGHTbutton (hovered over version) * **_NOTE_** - theese automatically move,
 - ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}sprite\}}}\$ ${{\textsf{\color{gray}sprAc1\}}}$ - Fake ACT button (hovered over version)
-- ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}sprite\}}}\$ ${{\textsf{\color{gray}sprIt1\}}}$` - Fake ITEM button (hovered over version)
+- ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}sprite\}}}\$ ${{\textsf{\color{gray}sprIt1\}}}$ - Fake ITEM button (hovered over version)
 - ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}sprite\}}}\$ ${{\textsf{\color{gray}sprMr1\}}}$ - Fake MERCY button (hovered over version)
 ## **Numbers**
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defFight`` - Default position of the FIGHT button
