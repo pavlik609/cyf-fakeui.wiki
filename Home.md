@@ -31,5 +31,6 @@
 ## **Numbers**
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defFight`` - Default position of the FIGHT button
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defAct`` - Default position of the ACT button
-- ${{\textsf{\color{#2AA172}number\}}}\$ ``defAct`` - Default position of the ACT button
+- ${{\textsf{\color{#2AA172}number\}}}\$ ``defItem`` - Default position of the ITEM button
+- ${{\textsf{\color{#2AA172}number\}}}\$ ``defMercy`` - Default position of the MERCY button
 # **KEEP IN MIND THAT THIS IS WORK IN PROGRESS** #
