@@ -33,4 +33,9 @@
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defAct`` - Default position of the ACT button
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defItem`` - Default position of the ITEM button
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defMercy`` - Default position of the MERCY button
+## **Functions**
+- ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockFight()`` - Blocks the FIGHT button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
+- ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockAct()`` - Blocks the ACT button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
+- ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockItem()`` - Blocks the ITEM button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
+- ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockMercy()`` - Blocks the MERCY button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
 # **KEEP IN MIND THAT THIS IS WORK IN PROGRESS** #
