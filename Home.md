@@ -41,5 +41,5 @@
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockAct()`` - Blocks the ACT button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockItem()`` - Blocks the ITEM button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockMercy()`` - Blocks the MERCY button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
-- ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}function\}}}\$ ${{\textsf{\color{gray}setPosRot()\}}}$ - Internal function, sets the position of the yellow button versions
+- ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}function\}}}\$ ${{\textsf{\color{gray}setPosRot()\}}}$ - Internal function, sets the position of the yellow button versions, could be used to update the positions after ``updateFakeUI()``
 # **KEEP IN MIND THAT THIS IS A WORK IN PROGRESS** #
