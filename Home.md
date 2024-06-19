@@ -33,9 +33,13 @@
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defAct`` - Default position of the ACT button
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defItem`` - Default position of the ITEM button
 - ${{\textsf{\color{#2AA172}number\}}}\$ ``defMercy`` - Default position of the MERCY button
+- ${{\textsf{\color{#2AA172}number\}}}\$ ``soulOffsetX`` - Offset of the soul from the buttons, **CAN** be modified
+- ${{\textsf{\color{#2AA172}number\}}}\$ ``soulOffsetY`` - Offset of the soul from the buttons, **CAN** be modified
 ## **Functions**
+- ${{\textsf{\color{#6432A8}function\}}}\$ ``updateFakeUI()`` - Main function, call this in your encounters ``Update()`` function
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockFight()`` - Blocks the FIGHT button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockAct()`` - Blocks the ACT button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockItem()`` - Blocks the ITEM button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
 - ${{\textsf{\color{#6432A8}function\}}}\$ ``BlockMercy()`` - Blocks the MERCY button (place the player using the ``State()`` function somewhere else in the occasion that this is blocked)
-# **KEEP IN MIND THAT THIS IS WORK IN PROGRESS** #
+- ${{\textsf{\color{red} < DEV >\}}}\$ ${{\textsf{\color{#BFBFBF}function\}}}\$ ${{\textsf{\color{gray}setPosRot()\}}}$ - Internal function, sets the position of the yellow button versions
+# **KEEP IN MIND THAT THIS IS A WORK IN PROGRESS** #
